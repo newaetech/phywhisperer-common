@@ -136,7 +136,7 @@ module fifo (
             fifo_async #(
                 .pDATA_WIDTH    (18),
                 .pDEPTH         (2048),
-                .pFALLTHROUGH   (0),
+                .pFALLTHROUGH   (1),
                 .pFLOPS         (0),
                 .pDISTRIBUTED   (0),
                 .pBRAM          (1)
@@ -145,7 +145,7 @@ module fifo (
                 .rclk                   (cwusb_clk),
                 .wrst_n                 (~reset_i),
                 .rrst_n                 (~reset_i),
-                .wfull_threshold_value  (8188),
+                .wfull_threshold_value  (2041),
                 .rempty_threshold_value (128),
                 .wen                    (I_wr),
                 .wdata                  (I_data),
@@ -162,7 +162,7 @@ module fifo (
             fifo_async #(
                 .pDATA_WIDTH    (18),
                 .pDEPTH         (8192),
-                .pFALLTHROUGH   (0),
+                .pFALLTHROUGH   (1),
                 .pFLOPS         (0),
                 .pDISTRIBUTED   (0),
                 .pBRAM          (1)
@@ -171,7 +171,7 @@ module fifo (
                 .rclk                   (cwusb_clk),
                 .wrst_n                 (~reset_i),
                 .rrst_n                 (~reset_i),
-                .wfull_threshold_value  (2041),
+                .wfull_threshold_value  (8188),
                 .rempty_threshold_value (128),
                 .wen                    (I_wr),
                 .wdata                  (I_data),
